@@ -52,4 +52,7 @@ class Matrix:
                 for k in range(self.cols) :
                     m[j][k] -= factor * m[i][k]
 
+    def identity() :
+        return Matrix([[1, 0], [0, 1]])
+
         return det
