@@ -30,8 +30,8 @@ class Matrix:
         ])
 
     def matmul(self, other) :
-        return Matrix([sum([[other.data[i][j] * self.data[j][k] for j in range(other.rows)]
-                            for i in range(other.cols)] for k in range(self.rows))])
+        return Matrix([[sum(self.data[i][j] * other.data[j][k] for j in range(other.rows))
+                            for i in range(other.cols)] for k in range(self.rows)])
 
     def transpose(self) :
         return Matrix([[self.data[i][j] for i in range(self.rows)] for j in range(self.cols)])
